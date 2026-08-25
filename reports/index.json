@@ -4,6 +4,40 @@
   "glassmorphic": false,
   "entries": [
     {
+      "id": "20260825-004348-ponp",
+      "title": "Nico Da Illustrious, Treebark Quickgrow",
+      "commanders": [
+        "Nico Da Illustrious",
+        "Treebark Quickgrow"
+      ],
+      "guild": {
+        "id": "736AD204-0213-E911-81AA-A77AA130EAB8",
+        "name": "Nic At Night In",
+        "tag": "EBG"
+      },
+      "dateStart": "2026-08-25T04:43:48.000Z",
+      "dateEnd": "2026-08-25T05:31:20.265Z",
+      "dateLabel": "25/08/2026, 00:43:48 - 25/08/2026, 01:31:20",
+      "url": "https://keikuya.github.io/gw2-ebg/?report=20260825-004348-ponp",
+      "summary": {
+        "borderlandsPct": 0.23529411764705882,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 26,
+            "color": "#ffffff"
+          },
+          {
+            "name": "Blue Borderlands",
+            "value": 8,
+            "color": "#3b82f6"
+          }
+        ],
+        "avgSquadSize": 30,
+        "avgEnemySize": 33
+      }
+    },
+    {
       "id": "20260822-223955-g137",
       "title": "David The Psalmist",
       "commanders": [
