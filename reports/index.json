@@ -4,6 +4,34 @@
   "glassmorphic": false,
   "entries": [
     {
+      "id": "20260827-003216-sshx",
+      "title": "Nico Da Illustrious",
+      "commanders": [
+        "Nico Da Illustrious"
+      ],
+      "guild": {
+        "id": "736AD204-0213-E911-81AA-A77AA130EAB8",
+        "name": "Nic At Night In",
+        "tag": "EBG"
+      },
+      "dateStart": "2026-08-27T04:32:16.000Z",
+      "dateEnd": "2026-08-27T05:08:00.948Z",
+      "dateLabel": "27/08/2026, 00:32:16 - 27/08/2026, 01:08:00",
+      "url": "https://keikuya.github.io/gw2-ebg/?report=20260827-003216-sshx",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 18,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 45,
+        "avgEnemySize": 27
+      }
+    },
+    {
       "id": "20260825-004348-ponp",
       "title": "Nico Da Illustrious, Treebark Quickgrow",
       "commanders": [
