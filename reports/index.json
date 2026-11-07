@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261107-011246-mh7u",
+      "title": "Cecílly",
+      "commanders": [
+        "Cecílly"
+      ],
+      "guild": {
+        "id": "D68760A1-BA58-F111-BB22-12A0968B4CAD",
+        "name": "Moist Wanted",
+        "tag": "WET"
+      },
+      "dateStart": "2026-11-07T06:12:46.000Z",
+      "dateEnd": "2026-11-07T07:16:47.201Z",
+      "dateLabel": "07/11/2026, 01:12:46 - 07/11/2026, 02:16:47",
+      "url": "https://keikuya.github.io/gw2-ebg/?report=20261107-011246-mh7u",
+      "publishedBy": "keikuya",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 35,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 5,
+        "avgEnemySize": 33
+      }
+    },
+    {
       "id": "20261107-011246-i5v4",
       "title": "Cecílly",
       "commanders": [
