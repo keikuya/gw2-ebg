@@ -5,9 +5,43 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.22.12"
+    "version": "3.25.0"
   },
   "entries": [
+    {
+      "id": "20261112-200759-b260",
+      "title": "Maryth Gatekeeper",
+      "commanders": [
+        "Maryth Gatekeeper"
+      ],
+      "guild": {
+        "id": "E371F962-79A0-45F7-8FFF-5A928B6BF553",
+        "name": "Mindless And Generic Identity",
+        "tag": "MAGI"
+      },
+      "dateStart": "2026-11-13T01:07:59.000Z",
+      "dateEnd": "2026-11-13T02:03:27.426Z",
+      "dateLabel": "12/11/2026, 20:07:59 - 12/11/2026, 21:03:27",
+      "url": "https://keikuya.github.io/gw2-ebg/?report=20261112-200759-b260",
+      "publishedBy": "keikuya",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 20,
+            "color": "#ffffff"
+          },
+          {
+            "name": "World vs World",
+            "value": 11,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 11,
+        "avgEnemySize": 12
+      }
+    },
     {
       "id": "20261107-011246-mh7u",
       "title": "Cecílly",
