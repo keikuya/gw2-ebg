@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261111-195734-ofbi",
+      "title": "Maryth Gatekeeper",
+      "commanders": [
+        "Maryth Gatekeeper"
+      ],
+      "guild": {
+        "id": "E371F962-79A0-45F7-8FFF-5A928B6BF553",
+        "name": "Mindless And Generic Identity",
+        "tag": "MAGI"
+      },
+      "dateStart": "2026-11-12T00:57:34.000Z",
+      "dateEnd": "2026-11-12T01:58:47.574Z",
+      "dateLabel": "11/11/2026, 19:57:34 - 11/11/2026, 20:58:47",
+      "url": "https://keikuya.github.io/gw2-ebg/?report=20261111-195734-ofbi",
+      "publishedBy": "keikuya",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 38,
+            "color": "#64748b"
+          },
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 18,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 11,
+        "avgEnemySize": 15
+      }
+    },
+    {
       "id": "20261112-200759-b260",
       "title": "Maryth Gatekeeper",
       "commanders": [
