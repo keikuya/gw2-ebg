@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261129-013346-jl7x",
+      "title": "Cecílly",
+      "commanders": [
+        "Cecílly"
+      ],
+      "guild": {
+        "id": "D68760A1-BA58-F111-BB22-12A0968B4CAD",
+        "name": "Moist Wanted",
+        "tag": "WET"
+      },
+      "dateStart": "2026-11-29T06:33:46.000Z",
+      "dateEnd": "2026-11-29T07:23:18.753Z",
+      "dateLabel": "29/11/2026, 01:33:46 - 29/11/2026, 02:23:18",
+      "url": "https://keikuya.github.io/gw2-ebg/?report=20261129-013346-jl7x",
+      "publishedBy": "keikuya",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 42,
+            "color": "#64748b"
+          },
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 32,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 5,
+        "avgEnemySize": 14
+      }
+    },
+    {
       "id": "20261111-195734-ofbi",
       "title": "Maryth Gatekeeper",
       "commanders": [
