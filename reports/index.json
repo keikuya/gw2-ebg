@@ -5,9 +5,43 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.25.0"
+    "version": "3.35.0"
   },
   "entries": [
+    {
+      "id": "20261206-015622-uhsr",
+      "title": "Avatar Boooombender",
+      "commanders": [
+        "Avatar Boooombender"
+      ],
+      "guild": {
+        "id": "D68760A1-BA58-F111-BB22-12A0968B4CAD",
+        "name": "Moist Wanted",
+        "tag": "WET"
+      },
+      "dateStart": "2026-12-06T06:56:22.000Z",
+      "dateEnd": "2026-12-06T07:47:44.347Z",
+      "dateLabel": "06/12/2026, 01:56:22 - 06/12/2026, 02:47:44",
+      "url": "https://keikuya.github.io/gw2-ebg/?report=20261206-015622-uhsr",
+      "publishedBy": "keikuya",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 59,
+            "color": "#ffffff"
+          },
+          {
+            "name": "World vs World",
+            "value": 5,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 5,
+        "avgEnemySize": 20
+      }
+    },
     {
       "id": "20261129-013346-jl7x",
       "title": "Cecílly",
