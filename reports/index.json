@@ -9,6 +9,50 @@
   },
   "entries": [
     {
+      "id": "20261213-000304-caga",
+      "title": "Avatar Boooombender",
+      "commanders": [
+        "Avatar Boooombender"
+      ],
+      "guild": {
+        "id": "D68760A1-BA58-F111-BB22-12A0968B4CAD",
+        "name": "Moist Wanted",
+        "tag": "WET"
+      },
+      "dateStart": "2026-12-13T05:03:04.000Z",
+      "dateEnd": "2026-12-13T08:08:57.445Z",
+      "dateLabel": "13/12/2026, 00:03:04 - 13/12/2026, 03:08:57",
+      "url": "https://keikuya.github.io/gw2-ebg/?report=20261213-000304-caga",
+      "publishedBy": "keikuya",
+      "summary": {
+        "borderlandsPct": 0.4107142857142857,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 33,
+            "color": "#ffffff"
+          },
+          {
+            "name": "Green Borderlands",
+            "value": 16,
+            "color": "#22c55e"
+          },
+          {
+            "name": "Red Borderlands",
+            "value": 5,
+            "color": "#ef4444"
+          },
+          {
+            "name": "Blue Borderlands",
+            "value": 2,
+            "color": "#3b82f6"
+          }
+        ],
+        "avgSquadSize": 3,
+        "avgEnemySize": 13
+      }
+    },
+    {
       "id": "20261211-232454-91xv",
       "title": "Cecílly",
       "commanders": [
