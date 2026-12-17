@@ -9,6 +9,38 @@
   },
   "entries": [
     {
+      "id": "20261215-234039-n6yw",
+      "title": "Unknown Commander",
+      "commanders": [],
+      "guild": {
+        "id": "D68760A1-BA58-F111-BB22-12A0968B4CAD",
+        "name": "Moist Wanted",
+        "tag": "WET"
+      },
+      "dateStart": "2026-12-16T04:40:39.000Z",
+      "dateEnd": "2026-12-16T05:45:26.097Z",
+      "dateLabel": "15/12/2026, 23:40:39 - 16/12/2026, 00:45:26",
+      "url": "https://keikuya.github.io/gw2-ebg/?report=20261215-234039-n6yw",
+      "publishedBy": "keikuya",
+      "summary": {
+        "borderlandsPct": 0.03125,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 31,
+            "color": "#ffffff"
+          },
+          {
+            "name": "Red Borderlands",
+            "value": 1,
+            "color": "#ef4444"
+          }
+        ],
+        "avgSquadSize": 2,
+        "avgEnemySize": 22
+      }
+    },
+    {
       "id": "20261217-002726-wrm0",
       "title": "Artëmyst, Cecílly",
       "commanders": [
