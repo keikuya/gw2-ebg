@@ -38,35 +38,6 @@
       }
     },
     {
-      "id": "20261219-015109-w55i",
-      "title": "Nicojii",
-      "commanders": [
-        "Nicojii"
-      ],
-      "guild": {
-        "id": "97867D45-7C84-EF11-81A9-8FB5CFBE7766",
-        "name": "Globburt Fan Club",
-        "tag": "glob"
-      },
-      "dateStart": "2026-12-19T06:51:09.000Z",
-      "dateEnd": "2026-12-19T07:52:16.453Z",
-      "dateLabel": "19/12/2026, 01:51:09 - 19/12/2026, 02:52:16",
-      "url": "https://keikuya.github.io/gw2-ebg/?report=20261219-015109-w55i",
-      "publishedBy": "keikuya",
-      "summary": {
-        "borderlandsPct": 0,
-        "mapSlices": [
-          {
-            "name": "Eternal Battlegrounds",
-            "value": 18,
-            "color": "#ffffff"
-          }
-        ],
-        "avgSquadSize": 13,
-        "avgEnemySize": 22
-      }
-    },
-    {
       "id": "20261215-234039-n6yw",
       "title": "Unknown Commander",
       "commanders": [],
